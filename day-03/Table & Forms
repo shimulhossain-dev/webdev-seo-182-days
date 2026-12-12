@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day-03 Tables & Forms</title>
+</head>
+
+<body>
+  <h1>My Practice Table</h1>
+  <h2>Dogs Table</h2>
+  <table>
+    <caption>Our dogs</caption>
+    <thead>
+      <tr>
+        <td></td>
+        <th scope="col">Knocky</th>
+        <th scope="col">Flor</th>
+        <th scope="col">Ella</th>
+        <th scope="col">Juan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Breed</th>
+        <td>Jack Russell</td>
+        <td>Street dog</td>
+        <td>Cocker Spaniel</td>
+      </tr>
+      <tr>
+        <th scope="row">Age</th>
+        <td>16</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <th scope="row">Owner</th>
+        <td>Mother-in-Law</td>
+        <td>Me</td>
+        <td>Me</td>
+        <td>Sister-in-Law</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>My Plan</h2>
+  <table>
+    <caption>My Weekly Study Plan</caption>
+    <thead>
+      <tr>
+        <td></td>
+        <th scope="col">Day</th>
+        <th scope="col">Topic</th>
+        <th scope="col">Hours</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Monday</th>
+        <td>HTML</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <th scope="row">Tuesday</th>
+        <td>CSS</td>
+        <td>2.5</td>
+      </tr>
+      <tr>
+        <th scope="row">Wednesday</th>
+        <td>JS</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <th scope="row">Thursday</th>
+        <td>HTML-2</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <th scope="row">Friday</th>
+        <td>CSS-2</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <th scope="row">Saturday</th>
+        <td>JS-2</td>
+        <td>3</td>
+      </tr>
+    </tbody>
+  </table>
+  <form action="./submit_page" method="get">
+    <h2>Contact Form</h2>
+    <p>
+      <label for="name">Name (required):</label>
+      <input type="text" name="name" id="name" required />
+    </p>
+    <p>
+      <label for="email">Email (required):</label>
+      <input type="email" name="email" id="email" required />
+    </p>
+    <p>
+      <label for="subject"> Subject (optional):</label>
+      <input type="text" name="subject" id="subject" />
+    </p>
+    <p>
+      <button type="submit">Submit</button>
+    </p>
+  </form>
+</body>
+
+</html>
