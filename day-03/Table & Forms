@@ -26,7 +26,8 @@
         <th scope="row">Breed</th>
         <td>Jack Russell</td>
         <td>Street dog</td>
-        <td>Cocker Spaniel</td>
+        <td>Cocker</td>
+        <td>Spaniel</td>
       </tr>
       <tr>
         <th scope="row">Age</th>
@@ -50,7 +51,6 @@
     <caption>My Weekly Study Plan</caption>
     <thead>
       <tr>
-        <td></td>
         <th scope="col">Day</th>
         <th scope="col">Topic</th>
         <th scope="col">Hours</th>
@@ -93,15 +93,23 @@
     <h2>Contact Form</h2>
     <p>
       <label for="name">Name (required):</label>
-      <input type="text" name="name" id="name" required />
+      <input type="text" name="name" id="name" required>
     </p>
     <p>
       <label for="email">Email (required):</label>
-      <input type="email" name="email" id="email" required />
+      <input type="email" name="email" id="email" required>
     </p>
     <p>
       <label for="subject"> Subject (optional):</label>
-      <input type="text" name="subject" id="subject" />
+      <select id="subject" name="subject">
+        <option value="web">Web Design</option>
+        <option value="seo">SEO</option>
+        <option value="others">others</option>
+      </select>
+    </p>
+    <p>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4"></textarea>
     </p>
     <p>
       <button type="submit">Submit</button>
